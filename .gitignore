@@ -1,4 +1,5 @@
 /translations/*.php
 /vendor/
 /.php_cs.cache
+/.php-cs-fixer.cache
 /config_*.xml
